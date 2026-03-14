@@ -1,14 +1,11 @@
 # ATIVIDADE PRÁTICA - MLP COM LLMs
-## Demonstração Interativa dos Conceitos da Aula 6
+## Demonstração Interativa dos Conceitos
 
 ---
 
 ## 🎯 OBJETIVO
 
 Usar ChatGPT, Claude ou Gemini para **simular** e **visualizar** conceitos de MLP de forma interativa e didática.
-
-**Duração:** 20-30 minutos  
-**Formato:** Demonstração em sala + prática individual/grupos
 
 ---
 
@@ -48,17 +45,6 @@ INSTRUÇÕES:
 Seja DIDÁTICO e mostre os CÁLCULOS!
 ```
 
-### **O que os alunos vão ver:**
-
-✅ Pesos iniciais aleatórios  
-✅ Forward propagation (cálculo camada por camada)  
-✅ Erro calculado  
-✅ Backpropagation (como pesos mudam)  
-✅ Convergência gradual  
-✅ XOR resolvido! 🎉
-
-### **Tempo:** 10-15 minutos
-
 ---
 
 ## 💻 OPÇÃO 2: COMPARADOR PERCEPTRON vs MLP (Intermediário)
@@ -96,16 +82,6 @@ TAREFA:
 Seja visual e didático!
 ```
 
-### **O que os alunos vão ver:**
-
-✅ Perceptron tentando e falhando  
-✅ Explicação geométrica (impossível traçar 1 linha)  
-✅ MLP conseguindo  
-✅ Visualização ASCII das fronteiras  
-✅ Comparação direta  
-
-### **Tempo:** 15-20 minutos
-
 ---
 
 ## 🎨 OPÇÃO 3: ARQUITETO DE MLP INTERATIVO (Avançado)
@@ -137,18 +113,6 @@ MODO INTERATIVO:
 
 Seja didático e justifique suas escolhas!
 ```
-
-### **O que os alunos vão ver:**
-
-✅ IA fazendo perguntas relevantes  
-✅ Sugestão de arquitetura justificada  
-✅ Explicação de cada camada  
-✅ Simulação de forward pass  
-✅ Cálculo de complexidade  
-✅ Insights sobre hiperparâmetros  
-
-### **Tempo:** 20-30 minutos
-
 ---
 
 ## 🚀 OPÇÃO 4: DEBUGGER DE REDE NEURAL (Mais Prático)
@@ -186,60 +150,9 @@ TAREFA:
 Seja técnico mas didático!
 ```
 
-### **O que os alunos vão ver:**
-
-✅ Diagnóstico de problemas comuns (vanishing gradient)  
-✅ Explicação técnica acessível  
-✅ Soluções práticas (usar ReLU, etc.)  
-✅ Raciocínio de um engenheiro de ML  
-✅ Boas práticas  
-
-### **Tempo:** 15-20 minutos
-
 ---
 
-## 📋 ROTEIRO PARA A AULA
-
-### **PREPARAÇÃO (5 min antes):**
-1. Abra ChatGPT/Claude/Gemini em tela cheia
-2. Projete na sala
-3. Teste o prompt escolhido
-
-### **DURANTE A AULA (após o BLOCO 3 - Backpropagation):**
-
-**Você diz:**
-> "Agora vamos ver tudo isso FUNCIONANDO na prática!
-> Vou usar uma IA para simular um MLP resolvendo XOR.
-> Prestem atenção nos cálculos!"
-
-### **EXECUÇÃO:**
-1. Cole o prompt (OPÇÃO 1 recomendada para primeira vez)
-2. Leia em voz alta conforme a IA responde
-3. **PAUSE** em momentos-chave:
-   - "Viram? Os pesos iniciais são aleatórios!"
-   - "Olha o forward pass calculando camada por camada!"
-   - "Agora o erro volta (backward)!"
-   - "Os pesos mudaram! Ficaram melhores!"
-
-4. **INTERAJA** com a IA na frente deles:
-   - "Agora mostre só a época 1 mais devagar"
-   - "Explique por que o ReLU é melhor que sigmoide aqui"
-   - "Teste com entrada (0,1) depois de treinar"
-
-### **APÓS A DEMONSTRAÇÃO:**
-> "Viram como funciona na prática?
-> Agora vocês vão fazer! 
-> Peguem seus celulares, abram ChatGPT/Claude/Gemini
-> e testem um dos prompts!"
-
-### **PRÁTICA INDIVIDUAL (10-15 min):**
-- Alunos experimentam nos celulares/computadores
-- Circule ajudando
-- Incentive variações do prompt
-
----
-
-## 🎓 VARIAÇÕES DE PROMPTS PARA ALUNOS
+## 🎓 VARIAÇÕES DE PROMPTS
 
 ### **Para quem quer ver código:**
 ```
@@ -277,27 +190,6 @@ Explique a arquitetura e justifique cada escolha.
 
 ---
 
-## ✅ CHECKLIST PARA O PROFESSOR
-
-Antes da aula:
-- [ ] Escolher qual opção usar (recomendo OPÇÃO 1)
-- [ ] Testar o prompt
-- [ ] Verificar projetor/conexão
-- [ ] Ter backup (print da resposta)
-
-Durante:
-- [ ] Explicar que é uma SIMULAÇÃO didática
-- [ ] Pausar e comentar os cálculos
-- [ ] Conectar com teoria da aula
-- [ ] Permitir perguntas
-
-Depois:
-- [ ] Liberar para prática
-- [ ] Circular ajudando
-- [ ] Coletar insights dos alunos
-
----
-
 ## 💡 BENEFÍCIOS DESTA ATIVIDADE
 
 ✅ **Visual:** Veem os cálculos acontecendo  
@@ -309,31 +201,18 @@ Depois:
 
 ---
 
-## ⚠️ AVISOS IMPORTANTES
-
-**DEIXE CLARO aos alunos:**
-
-1. "A IA está SIMULANDO - os números são aproximados"
-2. "É uma ferramenta DIDÁTICA, não substitui entender a teoria"
-3. "Validem as respostas com o que vimos na aula"
-4. "Se a IA errar algo, me avisem - vamos corrigir juntos"
-
----
-
 ## 🎯 RESULTADO ESPERADO
 
-Após esta atividade, os alunos:
-- ✅ Viram MLP funcionando "ao vivo"
-- ✅ Entenderam melhor forward e backward pass
-- ✅ Conectaram teoria com prática
-- ✅ Ganharam confiança para implementar
-- ✅ Se motivaram com IA! 🚀
+Após esta atividade:
+- ✅ MLP funcionando "ao vivo"
+- ✅ Entender melhor forward e backward pass
+- ✅ Conectar teoria com prática
+- ✅ Ganhar confiança para implementar
+- ✅ Se motivarem com IA! 🚀
 
 ---
 
-## 📱 PARA COMPARTILHAR COM ALUNOS
-
-**Copie e cole no Moodle/WhatsApp:**
+## 📱 EXPERIMENTE
 
 ```
 🤖 ATIVIDADE EXTRA - MLP Interativo
